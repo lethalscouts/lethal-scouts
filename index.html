@@ -194,7 +194,7 @@ small,.muted{color:var(--muted)}
     profileSay("Loading your athlete profile...");
     const { data, error } = await client
       .from("athletes")
-      .select("sport,position,age,experience,achievements")
+     .select("sport,position,age,experience,achievements,highlight_videos")
       .eq("id", currentUser.id)
       .maybeSingle();
 
